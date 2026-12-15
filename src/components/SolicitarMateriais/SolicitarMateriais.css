@@ -1,0 +1,250 @@
+.sm-band {
+    padding: 2rem 1.5rem;
+    margin: 1rem 0;
+}
+
+.sm-band-content {
+    text-align: left;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    background: #f4f8fb;
+    border: 1px solid #d9e6ef;
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+}
+
+.sm-band-title {
+    font-size: 1.4rem;
+    margin: 0 0 0.35rem;
+    color: #0b2b40;
+}
+
+.sm-band-text {
+    margin: 0;
+    color: #33566c;
+    font-size: 1rem;
+}
+
+.sm-open-btn {
+    background: var(--accent, #00AFEF);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.9rem 1.6rem;
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.03em;
+    cursor: pointer;
+    transition: filter 0.2s ease, transform 0.2s ease;
+    white-space: nowrap;
+}
+
+.sm-open-btn:hover {
+    filter: brightness(0.92);
+    transform: translateY(-1px);
+}
+
+.sm-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(6, 25, 38, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    z-index: 9999;
+    overflow-y: auto;
+}
+
+.sm-modal {
+    position: relative;
+    text-align: left;
+    background: #fff;
+    border-radius: 14px;
+    width: 100%;
+    max-width: 520px;
+    padding: 2rem;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.25);
+    margin: auto;
+}
+
+.sm-close {
+    position: absolute;
+    top: 0.6rem;
+    right: 0.9rem;
+    background: none;
+    border: none;
+    font-size: 1.9rem;
+    line-height: 1;
+    color: #33566c;
+    cursor: pointer;
+}
+
+.sm-modal-title {
+    font-size: 1.35rem;
+    margin: 0 0 0.4rem;
+    padding-right: 2rem;
+    color: #0b2b40;
+}
+
+.sm-modal-subtitle {
+    margin: 0 0 1.25rem;
+    color: #5b7484;
+    font-size: 0.9rem;
+}
+
+.sm-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.sm-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.sm-group label {
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: #0b2b40;
+}
+
+.sm-group input,
+.sm-group select {
+    width: 100%;
+    padding: 0.7rem 0.8rem;
+    border: 1px solid #c5d6e2;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    color: #0b2b40;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.sm-group input:focus,
+.sm-group select:focus {
+    outline: none;
+    border-color: var(--accent, #00AFEF);
+    box-shadow: 0 0 0 3px rgba(0, 175, 239, 0.15);
+}
+
+.sm-submit {
+    margin-top: 0.3rem;
+    background: var(--accent, #00AFEF);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.85rem 1.4rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    cursor: pointer;
+}
+
+.sm-submit:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.sm-error {
+    margin: 0;
+    color: #b3261e;
+    font-size: 0.9rem;
+}
+
+.sm-lgpd-notice {
+    background: #fdf7e3;
+    border-left: 3px solid #e0b83a;
+    border-radius: 6px;
+    padding: 0.9rem 1rem;
+}
+
+.sm-lgpd-notice p {
+    margin: 0;
+    font-size: 0.82rem;
+    line-height: 1.5;
+    color: #3a4a54;
+}
+
+.sm-lgpd-notice .copy-email-btn {
+    color: #0b6a8f;
+}
+
+.sm-lgpd-notice .copy-email-btn:hover {
+    color: #085571;
+}
+
+.sm-lgpd-notice .copy-toast {
+    background: #fdf7e3;
+    border-color: #e0b83a;
+    color: #6b5410;
+}
+
+.sm-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+}
+
+.sm-checkbox input[type="checkbox"] {
+    color-scheme: light;
+    width: 18px;
+    height: 18px;
+    margin: 0.15rem 0 0;
+    flex-shrink: 0;
+    cursor: pointer;
+    accent-color: var(--accent, #00AFEF);
+}
+
+.sm-checkbox label {
+    font-size: 0.85rem;
+    line-height: 1.45;
+    color: #3a4a54;
+    cursor: pointer;
+}
+
+.sm-link-termos {
+    color: #0b6a8f;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.sm-link-termos:hover {
+    color: #085571;
+}
+
+.sm-success {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    color: #0b2b40;
+}
+
+.sm-success p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .sm-band {
+        padding: 1.25rem 1rem;
+    }
+
+    .sm-band-content {
+        padding: 1.25rem;
+    }
+
+    .sm-open-btn {
+        width: 100%;
+    }
+
+    .sm-modal {
+        padding: 1.5rem 1.25rem;
+    }
+}

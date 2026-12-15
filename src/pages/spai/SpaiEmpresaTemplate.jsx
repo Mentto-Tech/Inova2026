@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import Header from '../../components/Header/Header'
 import CopyEmail from '../../components/CopyEmail'
 import Footer from '../../components/Footer/Footer'
+import SolicitarMateriais from '../../components/SolicitarMateriais/SolicitarMateriais'
 import { cityData } from '../../constants/cityData'
 import Logo from '../../assets/inovaskill/LogoInova.svg'
 import trilhas2 from '../../assets/pages/trilhas2.png'
@@ -266,6 +267,8 @@ export default function SpaiEmpresaTemplate({ city, groupId }) {
           )}
         </div>
       </section>
+
+      <SolicitarMateriais />
 
       <Footer
         organizerLogo={cityData[city]?.logo}

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import Header from '../../components/Header/Header'
 import CopyEmail from '../../components/CopyEmail'
 import Footer from '../../components/Footer/Footer'
+import SolicitarMateriais from '../../components/SolicitarMateriais/SolicitarMateriais'
 import { cityData } from '../../constants/cityData'
 import '../inovaskill2026/Inovaskill2026.css'
 import './SpaiTemplate.css'
@@ -334,6 +335,8 @@ export default function SpaiAlunoTemplate({ city, groupId }) {
             )}
           </div>
         </section>
+
+        <SolicitarMateriais />
 
         <Footer
           organizerLogo={cityData[city]?.logo}

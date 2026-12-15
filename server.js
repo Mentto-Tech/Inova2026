@@ -3,6 +3,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import dotenv from "dotenv";
 import subscribeHandler from "./api/subscribe.js";
+import solicitarMateriaisHandler from "./api/solicitar-materiais.js";
 
 dotenv.config();
 
@@ -16,6 +17,7 @@ app.use(express.json());
 
 // Keep the MailerLite call server-side so the API key is not exposed
 app.all("/api/subscribe", (req, res) => subscribeHandler(req, res));
+app.all("/api/solicitar-materiais", (req, res) => solicitarMateriaisHandler(req, res));
 
 app.use(express.static(distPath));
 

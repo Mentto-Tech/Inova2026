@@ -2,6 +2,7 @@ import '../inovaskill2026/Inovaskill2026.css'
 import './SpaiTemplate.css'
 import Header from '../../components/Header/Header'
 import Footer from '../../components/Footer/Footer'
+import SolicitarMateriais from '../../components/SolicitarMateriais/SolicitarMateriais'
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { cityData } from '../../constants/cityData'
@@ -250,6 +251,8 @@ export default function SpaiTemplate({ city }) {
             </div>
           </div>
         </section>
+
+        <SolicitarMateriais />
 
         <Footer
           organizerLogo={cityData[city]?.logo}

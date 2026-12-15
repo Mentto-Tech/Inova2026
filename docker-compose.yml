@@ -8,4 +8,8 @@ services:
       - "80:80"
     environment:
       - MAILERLITE_API_KEY=${MAILERLITE_API_KEY}
+      - RESEND_API_KEY=${RESEND_API_KEY}
+      - MATERIAIS_TO_EMAIL=${MATERIAIS_TO_EMAIL}
+      - MATERIAIS_FROM_EMAIL=${MATERIAIS_FROM_EMAIL}
+      - MATERIAIS_TRUST_PROXY=${MATERIAIS_TRUST_PROXY}
     restart: unless-stopped
