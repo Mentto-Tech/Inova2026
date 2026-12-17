@@ -105,7 +105,7 @@ export default function SolicitarMateriais() {
         <div>
           <h2 className="sm-band-title">Materiais de apoio</h2>
           <p className="sm-band-text">
-            Deseja aplicar o curso em algum ambiente da rede SPAI? Solicite aqui os materiais.
+            Deseja aplicar o programa em algum ambiente da rede SPAI? Solicite aqui os materiais.
           </p>
         </div>
         <button type="button" className="sm-open-btn" onClick={openModal}>
